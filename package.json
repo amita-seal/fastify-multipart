@@ -5,7 +5,7 @@
   "main": "index.js",
   "types": "index.d.ts",
   "dependencies": {
-    "@fastify/busboy": "^1.0.0",
+    "@fastify/busboy": "^3.2.1",
     "@fastify/deepmerge": "^1.0.0",
     "@fastify/error": "^3.0.0",
     "end-of-stream": "^1.4.4",
